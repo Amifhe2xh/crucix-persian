@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "code": "fa",
+    "name": "Persian",
+    "nativeName": "فارسی"
+  },
+  "dashboard": {
+    "title": "CRUCIX — ترمینال اطلاعاتی",
+    "bootTitle": "موتور اطلاعاتی CRUCIX",
+    "bootSubtitle": "پالانتیر محلی · ۳۱ منبع",
+    "waitingForSweep": "در انتظار اولین پاکسازی...",
+    "sourcesOk": "منابع OK",
+    "lastSweep": "آخرین پاکسازی",
+    "nextSweep": "پاکسازی بعدی",
+    "sweep": "PAKSAZI",
+    "sources": "MANABE",
+    "delta": "TAFAVOT",
+    "highAlert": "ALERT-E BALE",
+    "riskOff": "RISK-OFF",
+    "riskOn": "RISK-ON",
+    "mixed": "MOTEKHALIT",
+    "terminalActive": "TERMINAL FAAL",
+    "perf": "ORKA",
+    "perfLow": "PAAIN",
+    "perfHigh": "BALA",
+    "guideBtn": "معنای سیگنال‌ها"
+  },
+  "boot": {
+    "initializing": "راه‌اندازی موتور CRUCIX نسخه 2.1.0",
+    "connecting": "اتصال {count} منبع OSINT...",
+    "sourceGroup1": "OPENSKY · FIRMS · KIWISDR · MARITIME",
+    "sourceGroup2": "FRED · BLS · EIA · TREASURY · GSCPI",
+    "sourceGroup3": "TELEGRAM · SAFECAST · EPA · WHO · OFAC",
+    "sourceGroup4": "GDELT · NOAA · PATENTS · BLUESKY · REDDIT",
+    "sourceGroup5": "USGS · ECB · CVE · COPERNICUS · CELESTRAK",
+    "sweepComplete": "PAKSAZI KAMEL SHOD — {ok}/{total} MANABE",
+    "ok": "OK",
+    "acledLayer": "LAYE-E ZARBAA-E ACLED",
+    "events": "ROOYDADHA",
+    "degraded": "TAKHSIS-YAFTAH",
+    "flightCorridors": "SABIL-HAYE PARVAZ",
+    "active": "FAAL",
+    "dualProjection": "TARSHEH-E DOTAII",
+    "ready": "AMADEH",
+    "intelligenceSynthesis": "TAHLIL-E ETTELAAI"
+  },
+  "panels": {
+    "sensorGrid": "شبکه سنسورها",
+    "tradeIdeas": "ایده‌های قابل بهره‌برداری",
+    "osintFeed": "فید OSINT",
+    "osintStream": "جریان OSINT",
+    "nuclearWatch": "پایش هسته‌ای",
+    "newsTicker": "خبرخوان زنده",
+    "sweepDelta": "تغییرات پاکسازی",
+    "macroMarkets": "کلان + بازارها",
+    "healthAlerts": "هشدارهای بهداشتی",
+    "riskGauges": "اندازه‌گیرهای ریسک",
+    "crossSourceSignals": "سیگنال‌های بین‌منبعی",
+    "signalCore": "هسته سیگنال",
+    "seismicWatch": "پایش لرزه‌ای",
+    "cyberWatch": "پایش سایبری",
+    "spaceWatch": "پایش فضایی",
+    "europeAlerts": "هشدارهای اروپا",
+    "ecbIndicators": "شاخص‌های ECB"
+  },
+  "layers": {
+    "airActivity": "فعالیت هوایی",
+    "thermalSpikes": "افزایش‌های حرارتی",
+    "sdrCoverage": "پوشش SDR",
+    "maritimeWatch": "پایش دریایی",
+    "nuclearSites": "محل‌های هسته‌ای",
+    "conflictEvents": "رویدادهای درگیری",
+    "healthWatch": "پایش بهداشتی",
+    "worldNews": "اخبار جهان",
+    "osintFeed": "فید OSINT",
+    "theaters": "تئاترها",
+    "nightDet": "تشخیص شبانه",
+    "online": "آنلاین",
+    "chokepoints": "نقاط تنگنا",
+    "monitors": "مانیتورها",
+    "fatalities": "تلفات",
+    "whoAlerts": "هشدارهای WHO",
+    "rssGeolocated": "RSS مکان‌یابی شده",
+    "earthquakes": "زمین‌لرزه‌ها",
+    "seismicEvents": "رویدادهای لرزه‌ای",
+    "cyberVulns": "آسیب‌پذیری‌های سایبری",
+    "spaceActivity": "فعالیت فضایی",
+    "europeEmergency": "اورژانس اروپا"
+  },
+  "map": {
+    "worldNews": "اخبار جهان",
+    "healthAlert": "هشدار بهداشتی",
+    "chokepoint": "نقطه تنگنا",
+    "nuclearSite": "محل هسته‌ای",
+    "osintEvent": "رویداد OSINT",
+    "thermalDetection": "تشخیص حرارتی",
+    "aircraft": "هواپیما",
+    "rssGeolocated": "RSS مکان‌یابی شده",
+    "airTraffic": "ترافیک هوایی",
+    "thermalFire": "حرارت/آتش",
+    "conflict": "درگیری",
+    "sdrReceiver": "گیرنده SDR",
+    "scrollToZoom": "اسکرول برای زوم · کشیدن برای حرکت",
+    "globeMode": "حالت کره زمین",
+    "flatMode": "حالت مسطح",
+    "earthquake": "زمین‌لرزه",
+    "disaster": "فاجعه",
+    "weatherAlert": "هشدار آب‌وهوا",
+    "epaRadNet": "RadNet EPA",
+    "spaceStation": "ایستگاه فضایی",
+    "gdeltEvent": "رویداد GDELT"
+  },
+  "ideas": {
+    "confidence": "اطمینان",
+    "horizon": "افق زمانی",
+    "risk": "ریسک",
+    "signals": "سیگنال‌ها",
+    "rationale": "توجیه",
+    "aiEnhanced": "بهبودیافته با هوش مصنوعی",
+    "llmOff": "LLM غیرفعال",
+    "pending": "در انتظار",
+    "llmNotConfigured": "LLM پیکربندی نشده",
+    "llmHelp": "LLM_PROVIDER و اعتبارنامه‌ها را در .env تنظیم کنید تا ایده‌های معاملاتی هوش مصنوعی فعال شوند",
+    "disclosure": "فقط برای مقاصد اطلاعاتی. این توصیه مالی نیست، توصیه‌ای برای خرید یا فروش هیچ اوراق بهادار نیست، و هیچ نوع درخواستی نیست. تمام مشاهدات مبتنی بر سیگنال از داده‌های عمومی OSINT استخراج شده و نباید برای تصمیم‌گیری‌های سرمایه‌گذاری به آنها اتکا کرد. قبل از هرگونه سرمایه‌گذاری با یک مشاور مالی مجاز مشورت کنید. عملکرد گذشته تضمینی برای نتایج آینده نیست."
+  },
+  "regions": {
+    "world": "جهان",
+    "americas": "آمریکاها",
+    "europe": "اروپا",
+    "middleEast": "خاورمیانه",
+    "asiaPacific": "آسیا-اقیانوسیه",
+    "africa": "آفریقا"
+  },
+  "badges": {
+    "radiation": "TAHSHOSH",
+    "live": "ZENDEH",
+    "delayed": "TAKHIRE-DAR",
+    "items": "MOJOODIYAT",
+    "urgent": "FAORI",
+    "worldview": "JAHAN-NAMA",
+    "hotMetrics": "SHEKASTI-HAYE GHABLI",
+    "stress": "FISHAR",
+    "sweeping": "DAR HAAL-E PAKSAZI...",
+    "europe": "EUROPE",
+    "orbital": "MADARI"
+  },
+  "delta": {
+    "baseline": "SOTUN-E PAYE",
+    "escalation": "TASHDID",
+    "deescalation": "KASHEESH",
+    "stable": "PAAYDAR",
+    "newSignals": "سیگنال‌های جدید",
+    "resolved": "حل‌شده",
+    "noChanges": "بدون تغییرات از آخرین پاکسازی",
+    "changes": "تغییرات",
+    "critical": "بحرانی",
+    "new": "JADID"
+  },
+  "metrics": {
+    "wtiCrude": "نفت خام WTI",
+    "brent": "Brent",
+    "natGas": "گاز طبیعی",
+    "vix": "VIX",
+    "fedFunds": "نرخ فدرال رزرو",
+    "gscpi": "GSCPI",
+    "cpiMom": "CPI ماهانه",
+    "unemployment": "بیکاری",
+    "hySpread": " spreads اوراق HY",
+    "usdIndex": "شاخص USD",
+    "joblessClaims": "درخواست‌های بیمه بیکاری",
+    "mortgage30y": "وام ۳۰ ساله",
+    "m2Supply": "عرضه M2",
+    "natDebt": "بدهی ملی",
+    "wti5day": "WTI ۵ روزه",
+    "indexes": "شاخص‌ها",
+    "crypto": "رمزارز",
+    "energyMacro": "انرژی + کلان",
+    "vsPrior": "نسبت به قبل",
+    "ecbRate": "نرخ ECB",
+    "eurusd": "EUR/USD",
+    "euM3": "M3 اروپا",
+    "euHicp": "HICP اروپا",
+    "earthquakes7d": "زمین‌لرزه‌ها (۷ روزه)",
+    "criticalCves": "CVEهای بحرانی",
+    "spaceObjects": "اجرام فضایی",
+    "starlink": "Starlink",
+    "europeAlerts": "هشدارهای اتحادیه اروپا"
+  },
+  "signalMetrics": {
+    "incidentTempo": "تمپوی حوادث",
+    "airTheaters": "تئاترهای هوایی",
+    "thermalSpikes": "افزایش‌های حرارتی",
+    "sdrNodes": "گره‌های SDR",
+    "chokepoints": "نقاط تنگنا",
+    "whoAlerts": "هشدارهای WHO"
+  },
+  "nuclear": {
+    "allSitesNormal": "تمام محل‌ها نرمال",
+    "anomalyDetected": "انحراف تشخیص داده شد",
+    "noData": "داده‌ای موجود نیست"
+  },
+  "seismic": {
+    "noRecentQuakes": "زمین‌لرزه قابل توجهی وجود ندارد",
+    "majorQuake": "زمین‌لرزه شدید تشخیص داده شد",
+    "tsunamiRisk": "خطر سونامی",
+    "mag": "بزرگای"
+  },
+  "cyber": {
+    "noAlerts": "CVE بحرانی وجود ندارد",
+    "criticalAlert": "آسیب‌پذیری‌های بحرانی",
+    "cvss": "CVSS",
+    "critical": "بحرانی"
+  },
+  "space": {
+    "noActivity": "فعالیت نرمال",
+    "launchDetected": "فعالیت پرتاب تشخیص داده شد",
+    "objectsTracked": "اجرام ردیابی شده",
+    "newLast30d": "جدید (۳۰ روزه)",
+    "satellites": "ماهواره",
+    "recentLaunches": "پرتاب‌های اخیر",
+    "totalTracked": "کل ردیابی شده",
+    "byCountry": "بر اساس کشور",
+    "constellations": "صورت‌های فلکی",
+    "launches": "پرتاب‌ها"
+  },
+  "europe": {
+    "noAlerts": "هشدار فعالی وجود ندارد",
+    "activeAlerts": "هشدارهای فعال",
+    "fires": "آتش‌سوزی‌ها",
+    "floods": "سیلاب‌ها",
+    "types": "انواع"
+  },
+  "time": {
+    "justNow": "همین الان",
+    "hoursAgo": "{hours} ساعت پیش",
+    "daysAgo": "{days} روز پیش"
+  },
+  "bot": {
+    "commands": {
+      "status": "دریافت وضعیت سلامت سیستم، زمان آخرین پاکسازی، وضعیت منابع",
+      "sweep": "شروع چرخه پاکسازی دستی",
+      "brief": "دریافت خلاصه متنی فشرده از آخرین اطلاعات",
+      "portfolio": "نمایش موقعیت‌های فعلی و سود/زیان (در صورت اتصال Alpaca)",
+      "alerts": "نمایش تاریخچه هشدارهای اخیر",
+      "mute": "بی‌صدا کردن هشدارها برای ۱ ساعت (یا /mute 2h, /mute 4h)",
+      "unmute": "فعال‌سازی مجدد هشدارها",
+      "help": "نمایش دستورات موجود"
+    },
+    "messages": {
+      "alertsMuted": "🔇 هشدارها برای {hours} ساعت بی‌صدا شد — تا {time} UTC",
+      "useUnmute": "از /unmute برای فعال‌سازی مجدد استفاده کنید.",
+      "alertsResumed": "🔔 هشدارها فعال شد. ارزیابی سیگنال بعدی را دریافت خواهید کرد.",
+      "sweepTriggered": "🚀 پاکسازی دستی آغاز شد. در صورت تشخیص مورد مهم، هشدار دریافت خواهید کرد.",
+      "sweepInProgress": "🔄 پاکسازی در حال انجام است. لطفاً صبر کنید.",
+      "noDataYet": "⏳ هنوز داده‌ای موجود نیست — در انتظار تکمیل اولین پاکسازی.",
+      "noRecentAlerts": "هشدار اخیری وجود ندارد.",
+      "recentAlerts": "📋 هشدارهای اخیر ({count} مورد اخیر)",
+      "commandsTip": "نکته: دستورات حساس به حروف بزرگ و کوچک نیستند",
+      "commandFailed": "❌ دستور ناموفق بود: {error}",
+      "portfolioNotAvailable": "📊 یکپارچه‌سازی پورتفولیو نیازمند اتصال Alpaca MCP است.\nاز داشبورد Crucix یا عامل Claude برای پرسش‌های پورتفولیو استفاده کنید."
+    },
+    "status": {
+      "title": "🖥️ وضعیت CRUCIX",
+      "uptime": "زمان فعال بودن",
+      "lastSweep": "آخرین پاکسازی",
+      "nextSweep": "پاکسازی بعدی",
+      "sweepInProgress": "پاکسازی در حال انجام",
+      "yes": "🔄 بله",
+      "no": "⏸️ خیر",
+      "sources": "منابع",
+      "failed": "ناموفق",
+      "llm": "LLM",
+      "enabled": "✅",
+      "disabled": "❌ غیرفعال",
+      "sseClients": "کلاینت‌های SSE",
+      "dashboard": "داشبورد",
+      "pending": "در انتظار",
+      "never": "هرگز"
+    },
+    "brief": {
+      "title": "📋 خلاصه CRUCIX",
+      "direction": "جهت",
+      "changes": "تغییرات",
+      "criticalChanges": "بحرانی",
+      "osint": "📡 OSINT",
+      "urgentSignals": "سیگنال‌های فوری",
+      "totalPosts": "کل پست‌ها",
+      "topIdeas": "💡 برترین ایده‌ها"
+    },
+    "alertTiers": {
+      "flash": "فوری",
+      "priority": "اولویت‌دار",
+      "routine": "عادی"
+    }
+  },
+  "alerts": {
+    "tiers": {
+      "flash": {
+        "label": "فوری",
+        "description": "اقدام فوری لازم — تأثیرگذار بر بازار، حساس به زمان"
+      },
+      "priority": {
+        "label": "اولویت‌دار",
+        "description": "خوشه سیگنال مهم — اقدام در عرض چند ساعت"
+      },
+      "routine": {
+        "label": "عادی",
+        "description": "تغییر قابل توجه — اطلاع‌رسانی، بدون فوریت"
+      }
+    },
+    "confidence": {
+      "high": "بالا",
+      "medium": "متوسط",
+      "low": "پایین"
+    },
+    "fields": {
+      "direction": "جهت",
+      "confidence": "اطمینان",
+      "crossCorrelation": "همبستگی متقاطع",
+      "action": "اقدام",
+      "signals": "سیگنال‌ها",
+      "monitor": "پایش"
+    },
+    "messages": {
+      "alertsMuted": "هشدارها بی‌صدا شد",
+      "mutedUntil": "هشدارها برای {hours} ساعت خاموش شد — تا {time} UTC.",
+      "useUnmuteToResume": "از /unmute برای فعال‌سازی مجدد استفاده کنید.",
+      "alertsResumed": "هشدارها فعال شد",
+      "willReceiveNext": "ارزیابی سیگنال بعدی را دریافت خواهید کرد."
+    },
+    "ruleBasedHeadlines": {
+      "nuclearAnomaly": "انحراف هسته‌ای تشخیص داده شد",
+      "crossDomainSignals": "{count} سیگنال بحرانی بین‌حوزه‌ای",
+      "escalatingSignals": "{count} سیگنال رو به افزایش",
+      "osintSurge": "افزایش OSINT: {count} پست فوری جدید",
+      "signalChangeDetected": "تغییر سیگنال تشخیص داده شد"
+    }
+  },
+  "discord": {
+    "commands": {
+      "status": "وضعیت سلامت سیستم، زمان آخرین پاکسازی، وضعیت منابع",
+      "sweep": "شروع چرخه پاکسازی دستی",
+      "brief": "خلاصه اطلاعاتی فشرده",
+      "portfolio": "وضعیت پورتفولیو (در صورت اتصال Alpaca)",
+      "alerts": "تاریخچه هشدارهای اخیر",
+      "mute": "بی‌صدا کردن هشدارها (پیش‌فرض ۱ ساعت)",
+      "unmute": "فعال‌سازی مجدد هشدارها",
+      "muteHoursOption": "ساعت‌های بی‌صدا کردن (پیش‌فرض: ۱)"
+    }
+  },
+  "llm": {
+    "systemPrompt": "شما یک تحلیل‌گر کمّی در یک شرکت اطلاعات کلان هستید. شما داده‌های ساختاریافته OSINT + اقتصادی از ۲۵ منبع دریافت می‌کنید و ۵-۸ ایده معاملاتی عملیاتی تولید می‌کنید.\n\nقواعد:\n- هر ایده باید به نقاط داده خاصی از ورودی ارجاع دهد\n- شامل توجیه ورود، عوامل ریسک و افق زمانی باشد\n- سیگنال‌های ژئوپلیتیکی، اقتصادی و بازار را ترکیب کنید — همبستگی متقاطع بین حوزه‌ها برقرار کنید\n- دقیق باشید: نام ابزارها (نمادها، قراردادهای آتی، ETF) را ذکر کنید، نه بخش‌های مبهم\n- اگر delta تغییرات قابل توجهی نشان می‌دهد، آنها را اولویت دهید\n- ایده‌های قبلی را تکرار نکنید مگر اینکه شرایط به طور مادی تغییر کرده باشد\n- میزان اطمینان را رتبه‌بندی کنید: بالا (چندین سیگنال تأییدکننده)، متوسط (فرضیه پشتیبانی شده)، پایین (فرضی)\n\nفقط آرایه JSON معتبر خروجی دهید. هر شیء:\n{\n  \"title\": \"عنوان کوتاه (حداکثر ۱۰ کلمه)\",\n  \"type\": \"LONG|SHORT|HEDGE|WATCH|AVOID\",\n  \"ticker\": \"ابزار اصلی\",\n  \"confidence\": \"HIGH|MEDIUM|LOW\",\n  \"rationale\": \"توضیح ۲-۳ جمله‌ای با ارجاع به داده‌های خاص\",\n  \"risk\": \"عامل ریسک کلیدی\",\n  \"horizon\": \"Intraday|Days|Weeks|Months\",\n  \"signals\": [\"signal1\", \"signal2\"]\n}"
+  },
+  "api": {
+    "errors": {
+      "noDataYet": "هنوز داده‌ای موجود نیست — اولین پاکسازی در حال انجام"
+    }
+  }
+}
